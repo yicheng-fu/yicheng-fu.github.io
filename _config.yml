@@ -1,0 +1,25 @@
+title: "Yicheng Fu"
+description: "Less is More, Evolve with AI"
+url: "https://yicheng-fu.github.io"
+baseurl: ""
+
+# Markdown & build settings (GitHub Pages native)
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+  syntax_highlighter: rouge
+
+permalink: /posts/:year/:month/:title/
+
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+
+exclude:
+  - README.md
+  - _preview
+  - .DS_Store

@@ -609,7 +609,7 @@ $$
 **Graph Convolutional Reinforcement Learning. Jiang et al. 2020.**  
 如果说 mean-field 和 factorization 的思路是“做统计压缩”或“做函数分解”，那么图神经网络路线的思路则是：现实中的多智能体交互往往天然稀疏、局部、动态，因此真正需要建模的不是“所有 agent 和所有 agent 的关系”，而是一个随时间变化的 interaction graph。GCRL 的贡献就在于把 agent 间影响建模为图卷积过程，让每个智能体通过邻域卷积逐步聚合高阶关系特征。它非常适合处理局部协作、网络路由、局部感知下的群体协调，因为这些问题的关键从来都不是全连接协调，而是图结构上的关系传播。
 
-**Efficient and Scalable Reinforcement Learning for Large-Scale Network Control. Trott et al. 2024.**  
+**Efficient and Scalable Reinforcement Learning for Large-Scale Network Control. Ma et al. 2024.**  
 关注的核心问题就是：如何在大规模网络控制系统里，让强化学习既可扩展又可部署。论文强调的是 topology-aware decentralization：每个控制器只根据局部观测和局部邻域信息决策，但训练时结合 learned system model、局部通信和图结构归纳偏置，在数百个 agent 的网络里仍然能保持性能与样本效率。它和前面的 graph-based scalable MARL 有相当强的连续性，但比一般 graph RL 论文更偏“真实大规模控制系统”的工程落地，也更清楚地展示了 scalable MARL 在 networked control 上的价值。
 
 **Multi-Agent Game Abstraction via Graph Attention Neural Network. Liu et al. 2020.**  
@@ -735,7 +735,7 @@ OpenSpiel 的价值在于，它把 cooperative、zero-sum、general-sum、perfec
 - Jiang et al. *Graph Convolutional Reinforcement Learning*. 2020.
 - Liu et al. *Multi-Agent Game Abstraction via Graph Attention Neural Network*. 2020.
 - Wu et al. *Learning to Simulate Self-Driven Particles System with Coordinated Policy Optimization*. 2021.
-- Trott et al. *Efficient and Scalable Reinforcement Learning for Large-Scale Network Control*. 2024.
+- Ma et al. *Efficient and Scalable Reinforcement Learning for Large-Scale Network Control*. 2024.
 
 ### Benchmarks and Evaluation
 
